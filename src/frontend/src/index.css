@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.11 0.028 240;
+    --foreground: 0.93 0.018 240;
+    --card: 0.17 0.03 240;
+    --card-foreground: 0.93 0.018 240;
+    --popover: 0.19 0.032 240;
+    --popover-foreground: 0.93 0.018 240;
+    --primary: 0.52 0.22 263;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.22 0.035 240;
+    --secondary-foreground: 0.93 0.018 240;
+    --muted: 0.22 0.03 240;
+    --muted-foreground: 0.73 0.04 240;
+    --accent: 0.26 0.04 240;
+    --accent-foreground: 0.93 0.018 240;
+    --destructive: 0.63 0.22 22;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.26 0.04 240;
+    --input: 0.22 0.04 240;
+    --ring: 0.52 0.22 263;
+    --chart-1: 0.52 0.22 263;
+    --chart-2: 0.65 0.18 155;
+    --chart-3: 0.75 0.17 85;
+    --chart-4: 0.63 0.22 22;
+    --chart-5: 0.73 0.16 330;
+    --sidebar: 0.14 0.032 240;
+    --sidebar-foreground: 0.93 0.018 240;
+    --sidebar-primary: 0.52 0.22 263;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.19 0.035 240;
+    --sidebar-accent-foreground: 0.93 0.018 240;
+    --sidebar-border: 0.22 0.04 240;
+    --sidebar-ring: 0.52 0.22 263;
+    --samsung-blue: 0.35 0.2 263;
+    --samsung-blue-bright: 0.52 0.22 263;
+    --danger: 0.63 0.22 22;
+    --warning: 0.75 0.16 80;
+    --success: 0.65 0.18 155;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    background: linear-gradient(
+      135deg,
+      oklch(0.11 0.028 240),
+      oklch(0.13 0.03 235)
+    );
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: oklch(0.14 0.032 240);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.26 0.04 240);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.52 0.22 263);
+  }
+}
